@@ -1,4 +1,4 @@
-Доска проекта в [Miro](https://miro.com/app/board/uXjVNdbfZXM=/?share_link_id=24359392935)  (пароль: 12341234)  
+User Story Map, доска проекта в [Miro](https://miro.com/app/board/uXjVNdbfZXM=/?share_link_id=24359392935)  (пароль: 12341234)  
 
 Наш файл с командой, доступностью, МВП, вопросами менторам, ревью [Google Sheets](https://docs.google.com/spreadsheets/d/1A4EO-InI2JIjF1jn0dXXnCBY2N1izGayj0RXadILyx8/edit?usp=sharing)  
 
