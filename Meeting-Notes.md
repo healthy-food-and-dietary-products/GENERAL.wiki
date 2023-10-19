@@ -1,3 +1,30 @@
+## Meeting Notes 19.10  
+Запись созвона 
+
+**Присутствие команды - % :**  
+PM, SA:   
+UX / UI:   
+Frontend:   
+Backend:   
+QA:   
+
+**Ход проекта**
+**SA:**
+
+
+**UX / UI:**
+
+**Frontend:**
+
+
+**Backend:**
+
+**QA:**
+
+
+**Организационные моменты:**  
+
+
 ## Meeting Notes 16.10  
 Запись созвона [часть 1](https://disk.yandex.ru/i/_Wagao2LXEj0fw) [часть 2](https://disk.yandex.ru/i/sO7H-4M9q0cCKA)
 
@@ -8,7 +35,7 @@ Front: Виталий, Алексей, Влад, Андрей
 Back: Галя, Юлиана  
 QA: Наталья  
 
-**📝 Ход проекта**
+**Ход проекта**
 **СА:**
 - продолжаем работу над User Story, уже сделан хороший объём: [Миро](https://miro.com/app/board/uXjVNdbfZXM=/?moveToWidget=3458764566561919104&cot=14)
 
