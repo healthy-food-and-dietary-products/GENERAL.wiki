@@ -4,7 +4,8 @@
 * Повестки созвонов [google docs](https://docs.google.com/document/d/1uD0R1WixlTW2Z7OP_5hQ7QGBRvfOKyj-uYiD9W203m4/edit?usp=sharing)
 * Протоколы созвонов [Meeting Notes](https://github.com/healthy-food-and-dietary-products/GENERAL/wiki/Meeting-Notes)  
 * Информация по ревью [тут](https://github.com/healthy-food-and-dietary-products/GENERAL/wiki/Ревью)  
-* Вебинары, полезная информация [тут](https://github.com/healthy-food-and-dietary-products/GENERAL/wiki/ВЕБИНАРЫ--и-ПОЛЕЗНАЯ-ИНФОРМАЦИЯ)
+* Вебинары, полезная информация [тут](https://github.com/healthy-food-and-dietary-products/GENERAL/wiki/ВЕБИНАРЫ--и-ПОЛЕЗНАЯ-ИНФОРМАЦИЯ)  
+* Календарь проекта: [яндекс](https://calendar.yandex.ru/embed/month?&layer_ids=25835075&tz_id=Europe/Moscow&layer_names=PROJECT)
 
 **Проект**
 * Визуализация структуры сайта [Mind map Miro](https://miro.com/app/board/uXjVNdbfZXM=/?moveToWidget=3458764567656408232&cot=14)
