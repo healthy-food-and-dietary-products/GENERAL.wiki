@@ -1,6 +1,6 @@
 **Органайзинг**  
 
-* Наш файл с командой, доступностью, МВП, вопросами менторам, ревью [Google Sheets](https://docs.google.com/spreadsheets/d/1A4EO-InI2JIjF1jn0dXXnCBY2N1izGayj0RXadILyx8/edit?usp=sharing)  
+* Наш файл с командой, доступностью, МВП, вопросами менторам, ревью [google docs](https://docs.google.com/spreadsheets/d/1A4EO-InI2JIjF1jn0dXXnCBY2N1izGayj0RXadILyx8/edit?usp=sharing)  
 * Повестки созвонов [google docs](https://docs.google.com/document/d/1uD0R1WixlTW2Z7OP_5hQ7QGBRvfOKyj-uYiD9W203m4/edit?usp=sharing)
 * Протоколы созвонов [Meeting Notes](https://github.com/healthy-food-and-dietary-products/GENERAL/wiki/Meeting-Notes)  
 * Информация по ревью [тут](https://github.com/healthy-food-and-dietary-products/GENERAL/wiki/Ревью)  
