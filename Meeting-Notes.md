@@ -1,3 +1,35 @@
+## Meeting Notes 09.11  (4 спринт 2 синк)
+Видео запись синка - [тут](https://disk.yandex.ru/i/nS07Qt1yaXVZ_Q)
+
+🦸‍♀️ **Присутствие команды - 55 % :**  
+PM, SA: Семён, Карина  
+UX / UI: Елена,   
+Frontend: Алексей, Андрей     
+Backend: Галина, Константин   
+QA: Светлана, Ольга, Елена
+
+***
+
+**Ход проекта / принятые решения**  
+🏔 **Общие вопросы:**  
+1. заполняем [лист "доступность"](https://docs.google.com/spreadsheets/d/1A4EO-InI2JIjF1jn0dXXnCBY2N1izGayj0RXadILyx8/edit?usp=sharing) на следующую неделю
+2.  @KarinaSiamanta подготовила красивый шаблон презентации [google docs](https://docs.google.com/presentation/d/1A7bdTu0_shaEf0uV_YyBgaGa-iJmYwodtnqlI_lpLEw/edit?usp=sharing)
+- от команд на питчинг 14.11 в 18:30 презентуют: @KarinaSiamanta @semyon204 @dari_eg @smallena @maik791277 @Earlinn @Li_Svetenok  
+- наполняем презентацию до 11.11 (вечер);  
+весь материал пересылаем @KarinaSiamanta, она уже верстает презентацию;  
+ответственные за материал - презентующие ( @semyon204 @dari_eg @smallena @maik791277 @Earlinn @Li_Svetenok  )  
+- репетиция презентации в понедельник 13.11 на общем созвоне  
+3. наполнение каталога товарами:  
+картинки - @smallena ; описания - @KarinaSiamanta ( @semyon204 )
+
+⚙ **Backend / Frontend:**
+- 10.11 отправляем ревью до 12:00  
+- заливаем проект на хостинг до вечера воскресенья 12.11 @ @Earlinn @yesjs
+
+
+
+***
+
 ## Meeting Notes 06.11  (4 спринт 1 синк)
 Видео запись синка - [тут](https://disk.yandex.ru/i/Bna2rh693FejNw)
 
