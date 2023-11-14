@@ -1,3 +1,26 @@
+## Meeting Notes 13.11  (5 спринт 1 синк)
+Видео запись синка - [тут](https://disk.yandex.ru/i/_C4N1O_L-KCDng)
+
+🦸‍♀️ **Присутствие команды - 47 % :**  
+PM, SA: Семён, Карина  
+UX / UI: Елена   
+Frontend: Алексей, Андрей, Владислав     
+Backend: Галина, Константин   
+QA: Светлана
+
+***
+
+**Ход проекта / принятые решения**  
+🏔 **Общие вопросы:**  
+* репетиция питчинга по [презентации](https://docs.google.com/presentation/d/1A7bdTu0_shaEf0uV_YyBgaGa-iJmYwodtnqlI_lpLEw/edit?usp=sharing) прошла успешно. Среднее время выступления 3:30 + -
+* 14.11 18:30 питчинг (скорей всего по зуму, проверьте у себя, что установлен и настроен)
+* выступающие  по порядку @semyon204 @KarinaSiamanta @dari_eg @smallena @maik791277 @Earlinn @Li_Svetenok @semyon204
+
+
+
+
+
+***
 ## Meeting Notes 09.11  (4 спринт 2 синк)
 Видео запись синка - [тут](https://disk.yandex.ru/i/nS07Qt1yaXVZ_Q)
 
