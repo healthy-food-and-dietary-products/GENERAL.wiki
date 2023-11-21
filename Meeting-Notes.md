@@ -1,3 +1,44 @@
+## Meeting Notes 20.11  (6 спринт 1 синк)
+Видео запись синка - [тут](https://disk.yandex.ru/i/uqA-M34t_rNNZQ)
+
+🦸‍♀️ **Присутствие команды - 57 % :**  
+PM, SA: Семён, Карина, Дарья  
+UX / UI: Елена, Дарья   
+Frontend: Влад, Егор   
+Backend: Галина, Юлиана  
+QA: Светлана, Ольга 
+
+***
+
+**Ход проекта / принятые решения**  
+🏔 **Общие вопросы:**  
+* заполняем [лист "доступность"](https://docs.google.com/spreadsheets/d/1A4EO-InI2JIjF1jn0dXXnCBY2N1izGayj0RXadILyx8/edit?usp=sharing) на текущий 6 спринт ( @mmariaiv @maik791277 @sharapov202 @Bi_oKey @TatyanaGazit )
+* бекенд прошло 5-е ревью, дана обратная связь  
+  
+📊 **SA:**  
+* стараемся к пятнице сделать спецификацию
+
+🎨 **UX / UI**
+* новые вводные для корзины неавторизованного пользователя, обсудить нужны ли новые экраны ( @dari_eg @smallena @dariaakulova)
+* продолжаем заниматься дизайном мобильной версии
+
+
+
+⚙ **Backend / Frontend:**
+* значительная часть МВП, со стороны фронта, будет готова ориентировочно среда-пятница 6 спринта
+* сделать тень помягче от картинки в карточке товара @yesjs @maik791277
+* уточнить единицы измерения продуктов в карточке товара @Earlinn  
+* в пятницу 24 ноября в 19:30 состоиться АМА-сессия для команд Frontend'а от ментора Алексея Мартынова ( @yesjs @mmariaiv @maik791277 @egor_kolesnikov_1994 @noctkpuntym )  
+Ссылка на видеовстречу: [zoom](https://yandex.zoom.us/j/97160214652)  
+Вопросы к четвергу писать в специальную табличку для АМА-сессии: [google docs](https://docs.google.com/spreadsheets/d/102wuq6kTgSBbhm6a05zhYPgticVxnYcmXTIH75cSPN0/edit?usp=sharing)
+
+
+
+
+
+
+
+***
 ## Meeting Notes 16.11  (5 спринт 2 синк)
 Видео запись синка - [тут](https://disk.yandex.ru/i/sERcOpnulitUVQ)
 
