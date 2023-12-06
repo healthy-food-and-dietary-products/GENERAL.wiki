@@ -8,7 +8,7 @@
 * Календарь проекта: [яндекс](https://calendar.yandex.ru/embed/month?&layer_ids=25835075&tz_id=Europe/Moscow&layer_names=PROJECT)
 
 ## **Проект**  
-* Сайт [GooDFooD](https://goodfood.acceleratorpracticum.ru/)
+* Сайт [GOODFOOD](https://goodfood.acceleratorpracticum.ru/)
 * Визуализация структуры сайта [Mind map Miro](https://miro.com/app/board/uXjVNdbfZXM=/?moveToWidget=3458764567656408232&cot=14)
 * Спецификация требований  [google docs](https://docs.google.com/document/d/14wuGhcx2ZiCdd9zaOkRaPifwISg_0vUFeAk59DmO7l0/edit?usp=sharing)
 * User Story  [Miro](https://miro.com/app/board/uXjVNdbfZXM=/?share_link_id=24359392935)  (пароль: 12341234)  
