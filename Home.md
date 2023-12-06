@@ -1,4 +1,4 @@
-**Органайзинг**  
+## **Органайзинг**  
 
 * Наш файл с командой, доступностью, МВП, вопросами менторам, ревью [google docs](https://docs.google.com/spreadsheets/d/1A4EO-InI2JIjF1jn0dXXnCBY2N1izGayj0RXadILyx8/edit?usp=sharing)  
 * Повестки созвонов [google docs](https://docs.google.com/document/d/1uD0R1WixlTW2Z7OP_5hQ7QGBRvfOKyj-uYiD9W203m4/edit?usp=sharing)
@@ -7,7 +7,8 @@
 * Вебинары, полезная информация [тут](https://github.com/healthy-food-and-dietary-products/GENERAL/wiki/ВЕБИНАРЫ--и-ПОЛЕЗНАЯ-ИНФОРМАЦИЯ)  
 * Календарь проекта: [яндекс](https://calendar.yandex.ru/embed/month?&layer_ids=25835075&tz_id=Europe/Moscow&layer_names=PROJECT)
 
-**Проект**
+## **Проект**  
+* Сайт [GooDFooD](https://goodfood.acceleratorpracticum.ru/)
 * Визуализация структуры сайта [Mind map Miro](https://miro.com/app/board/uXjVNdbfZXM=/?moveToWidget=3458764567656408232&cot=14)
 * Спецификация требований  [google docs](https://docs.google.com/document/d/14wuGhcx2ZiCdd9zaOkRaPifwISg_0vUFeAk59DmO7l0/edit?usp=sharing)
 * User Story  [Miro](https://miro.com/app/board/uXjVNdbfZXM=/?share_link_id=24359392935)  (пароль: 12341234)  
