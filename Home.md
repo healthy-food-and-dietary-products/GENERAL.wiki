@@ -11,6 +11,7 @@
 * Сайт [GOODFOOD](https://goodfood.acceleratorpracticum.ru/)
 * Визуализация структуры сайта [Mind map Miro](https://miro.com/app/board/uXjVNdbfZXM=/?moveToWidget=3458764567656408232&cot=14)
 * Спецификация требований  [google docs](https://docs.google.com/document/d/14wuGhcx2ZiCdd9zaOkRaPifwISg_0vUFeAk59DmO7l0/edit?usp=sharing)
+* Руководство пользователя  [https://docs.google.com/document/d/1DTXpPp45fqqdOzZLV5Hmn5nWCgJjMeyD8fPrseh0Z8U/edit#heading=h.lmt3nhih4es1)
 * User Story  [Miro](https://miro.com/app/board/uXjVNdbfZXM=/?share_link_id=24359392935)  (пароль: 12341234)  
 * Wareframe"ы  [Figma](https://www.figma.com/file/AQCSX3HGPVThk3lmZEhF3o/Магазин-здоровой-и-диетической-еды?type=design&node-id=122-678&mode=design&t=9qsB1tRa0SvdMEye-0)  
 
