@@ -22,7 +22,7 @@
 ## **ЗАЩИТЫ** 
 * 1-ый релиз - 14.11.2023  [презентация](https://docs.google.com/presentation/d/1A7bdTu0_shaEf0uV_YyBgaGa-iJmYwodtnqlI_lpLEw/edit#slide=id.g2991969e8c3_1_2) + [1-ая защита](https://disk.yandex.ru/i/xCRskfX_FKrsIw)
 * 2-ой релиз - 12.12.2023 [2-ая защита](https://disk.yandex.ru/i/YTcZTzDQZuC3Xg)
-* 3-ий релиз - 16.01.2024  [3-ья защита](https://disk.yandex.ru/i/UeihXn_2jfKb1g)
+* 3-ий релиз - 16.01.2024  [3-я защита](https://disk.yandex.ru/i/UeihXn_2jfKb1g)
 
 
 
