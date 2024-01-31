@@ -19,6 +19,7 @@
 * Чек листы для тестирования [google docs](https://docs.google.com/spreadsheets/d/1PTw3OYn2l2izq1SnGrno6yvZ9gNA7UUHoGOVZyNFjYQ/edit?usp=sharing)
 * Тест План [google docs](https://docs.google.com/document/d/1f_DlCfc_o36vpf3I5-kb7815gvAg4olHHphIdRENBS0/edit?usp=drivesdk)
 * БД-модели GOODFOOD [google docs](https://docs.google.com/document/d/1bOMJoWHxL_IwNOEAHQltkTsOxGXFBjPeAOohXhRlWwg/edit#heading=h.xbqquxcd9pj1)
+* Папка со статикой бэкенда [Яндекс.Диск](https://disk.yandex.kz/d/3pMfTcldvUNuJw)
 
 ## **ЗАЩИТЫ** 
 * 1-ый релиз - 14.11.2023  [презентация](https://docs.google.com/presentation/d/1A7bdTu0_shaEf0uV_YyBgaGa-iJmYwodtnqlI_lpLEw/edit#slide=id.g2991969e8c3_1_2) + [1-ая защита](https://disk.yandex.ru/i/xCRskfX_FKrsIw)
